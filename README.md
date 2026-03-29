@@ -10,7 +10,7 @@ Kubernetes
 Advanced DevOps Automation
 
 Projects
-NGINX Reverse Proxy, Upstream Proxy, Pathbased Routing
+NGINX Reverse Proxy
 AWS Three Tier Architecture
 Docker Container Deployment
 Terraform Infrastructure Automation
